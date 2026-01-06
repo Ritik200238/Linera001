@@ -1,0 +1,184 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * {
+    @apply m-0 p-0 box-border;
+  }
+
+  body {
+    @apply bg-gradient-to-br from-slate-900 via-blue-900 to-slate-900 text-white antialiased;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+      'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue', sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  button {
+    font-family: inherit;
+  }
+
+  button:disabled {
+    @apply opacity-50 cursor-not-allowed;
+  }
+}
+
+@layer components {
+  /* Glass morphism effect */
+  .glass {
+    @apply bg-white/10 backdrop-blur-md border border-white/20 shadow-xl;
+  }
+
+  .glass-dark {
+    @apply bg-black/20 backdrop-blur-md border border-white/10 shadow-xl;
+  }
+
+  /* Button variants */
+  .btn-primary {
+    @apply px-6 py-3 bg-gradient-to-r from-blue-600 to-blue-500 hover:from-blue-500 hover:to-blue-400;
+    @apply rounded-lg font-semibold text-white shadow-lg shadow-blue-500/50;
+    @apply transition-all duration-200 hover:scale-105 hover:shadow-blue-400/60;
+    @apply active:scale-100 disabled:opacity-50 disabled:cursor-not-allowed disabled:hover:scale-100;
+  }
+
+  .btn-secondary {
+    @apply px-6 py-3 glass hover:bg-white/20 rounded-lg font-semibold;
+    @apply transition-all duration-200 hover:scale-105;
+    @apply active:scale-100 disabled:opacity-50 disabled:cursor-not-allowed;
+  }
+
+  .btn-danger {
+    @apply px-6 py-3 bg-gradient-to-r from-red-600 to-red-500 hover:from-red-500 hover:to-red-400;
+    @apply rounded-lg font-semibold text-white shadow-lg shadow-red-500/50;
+    @apply transition-all duration-200 hover:scale-105 hover:shadow-red-400/60;
+    @apply active:scale-100 disabled:opacity-50 disabled:cursor-not-allowed;
+  }
+
+  .btn-success {
+    @apply px-6 py-3 bg-gradient-to-r from-green-600 to-green-500 hover:from-green-500 hover:to-green-400;
+    @apply rounded-lg font-semibold text-white shadow-lg shadow-green-500/50;
+    @apply transition-all duration-200 hover:scale-105 hover:shadow-green-400/60;
+    @apply active:scale-100 disabled:opacity-50 disabled:cursor-not-allowed;
+  }
+
+  .btn-sm {
+    @apply px-4 py-2 text-sm;
+  }
+
+  .btn-lg {
+    @apply px-8 py-4 text-lg;
+  }
+
+  /* Card components */
+  .card {
+    @apply glass rounded-xl p-6 shadow-2xl;
+  }
+
+  .card-hover {
+    @apply card transition-all duration-300 hover:scale-105 hover:shadow-blue-500/20;
+  }
+
+  /* Input fields */
+  .input {
+    @apply w-full px-4 py-3 glass rounded-lg text-white placeholder-gray-400;
+    @apply focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent;
+    @apply transition-all duration-200;
+  }
+
+  /* Tower specific styles */
+  .tower-arrow {
+    @apply bg-green-500/20 border-green-500 text-green-300;
+  }
+
+  .tower-cannon {
+    @apply bg-red-500/20 border-red-500 text-red-300;
+  }
+
+  .tower-magic {
+    @apply bg-purple-500/20 border-purple-500 text-purple-300;
+  }
+
+  .tower-ice {
+    @apply bg-cyan-500/20 border-cyan-500 text-cyan-300;
+  }
+
+  .tower-lightning {
+    @apply bg-yellow-500/20 border-yellow-500 text-yellow-300;
+  }
+
+  /* Stats display */
+  .stat-card {
+    @apply glass rounded-lg p-4 flex flex-col items-center justify-center;
+  }
+
+  .stat-value {
+    @apply text-3xl font-bold bg-gradient-to-r from-blue-400 to-purple-400 bg-clip-text text-transparent;
+  }
+
+  .stat-label {
+    @apply text-sm text-gray-400 uppercase tracking-wider;
+  }
+
+  /* Game grid */
+  .grid-cell {
+    @apply w-full h-full border border-gray-700/30 transition-colors duration-150;
+  }
+
+  .grid-cell-path {
+    @apply bg-yellow-900/20 border-yellow-700/50;
+  }
+
+  .grid-cell-spawn {
+    @apply bg-red-900/30 border-red-700/50;
+  }
+
+  .grid-cell-base {
+    @apply bg-blue-900/30 border-blue-700/50;
+  }
+
+  .grid-cell-hover {
+    @apply bg-blue-500/20 border-blue-500;
+  }
+
+  /* Health bar */
+  .health-bar {
+    @apply w-full h-2 bg-gray-700 rounded-full overflow-hidden;
+  }
+
+  .health-bar-fill {
+    @apply h-full bg-gradient-to-r from-red-500 to-red-400 transition-all duration-300;
+  }
+
+  /* Wave progress */
+  .wave-progress {
+    @apply w-full h-1 bg-gray-700 rounded-full overflow-hidden;
+  }
+
+  .wave-progress-fill {
+    @apply h-full bg-gradient-to-r from-blue-500 to-purple-500 transition-all duration-300;
+  }
+}
+
+@layer utilities {
+  .text-glow {
+    text-shadow: 0 0 10px rgba(59, 130, 246, 0.8), 0 0 20px rgba(59, 130, 246, 0.5);
+  }
+
+  .text-glow-green {
+    text-shadow: 0 0 10px rgba(34, 197, 94, 0.8), 0 0 20px rgba(34, 197, 94, 0.5);
+  }
+
+  .text-glow-red {
+    text-shadow: 0 0 10px rgba(239, 68, 68, 0.8), 0 0 20px rgba(239, 68, 68, 0.5);
+  }
+
+  .scrollbar-hide {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+
+  .scrollbar-hide::-webkit-scrollbar {
+    display: none;
+  }
+}

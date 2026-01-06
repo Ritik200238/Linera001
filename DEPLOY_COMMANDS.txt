@@ -1,0 +1,77 @@
+==============================================
+🚀 COPY AND PASTE THESE COMMANDS ONE BY ONE
+==============================================
+
+Step 1: Navigate to frontend directory
+---------------------------------------
+cd D:\workspace\frontend
+
+
+Step 2: Initialize Git
+-----------------------
+git init
+
+
+Step 3: Add all files
+----------------------
+git add .
+
+
+Step 4: Create commit
+---------------------
+git commit -m "🚀 Tower Defense - Premium Frontend Ready"
+
+
+Step 5: Add your GitHub remote
+-------------------------------
+git remote add origin https://github.com/Ritik200238/tower-defense-frontend.git
+
+
+Step 6: Rename branch to main
+------------------------------
+git branch -M main
+
+
+Step 7: Push to GitHub
+----------------------
+git push -u origin main
+
+NOTE: You'll need to enter:
+- Username: Ritik200238
+- Password: Your GitHub Personal Access Token (NOT your password)
+
+Create token at: https://github.com/settings/tokens
+
+
+==============================================
+✅ AFTER PUSHING TO GITHUB
+==============================================
+
+1. Go to: https://vercel.com/new
+2. Click "Continue with GitHub"
+3. Find "tower-defense-frontend"
+4. Click "Import"
+5. Click "Deploy"
+6. Wait 2-3 minutes
+7. ✅ GET YOUR LIVE URL!
+
+
+==============================================
+📝 YOUR IMPORTANT LINKS
+==============================================
+
+GitHub Repo (after creation):
+https://github.com/Ritik200238/tower-defense-frontend
+
+Vercel Deployment:
+https://vercel.com/new
+
+Create GitHub Token:
+https://github.com/settings/tokens
+
+
+==============================================
+🎉 YOU'RE READY TO GO!
+==============================================
+
+Just copy these commands one by one into your terminal!
